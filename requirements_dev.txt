@@ -5,6 +5,6 @@ pytest-asyncio
 types-PyYAML
 pre-commit>=4.7.0
 ruff~=0.17
-mkdocs-material==9.7.1
+mkdocs-material==9.8.3
 mkdocstrings[python]==1.0.8
 pymdown-extensions<14
